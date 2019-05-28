@@ -1,0 +1,1 @@
+The app supports some configuration changes for use in different countries. These can be found in `src/environments/region.ts`. Currently this includes currency and some local language translations for Malawi and Kenya
